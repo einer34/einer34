@@ -75,5 +75,4 @@ Estoy reorganizando mi GitHub para mostrar mejor mis proyectos reales. Varios si
 
 - GitHub: [@einer34](https://github.com/einer34)
 - Email: `einer34@hotmail.com`
-- LinkedIn: `AGREGAR_LINKEDIN`
-- Portafolio: `AGREGAR_URL_PORTAFOLIO`
+- LinkedIn: [linkedin.com/in/einer34](https://www.linkedin.com/in/einer34/)
