@@ -19,14 +19,14 @@ He desarrollado proyectos para gestion comercial, transporte, ventas, servicio t
 Sistemas completos orientados a operacion y gestion empresarial:
 
 - **MundoTransfer SPA**: desarrollo de CRM completo para gestion operativa y comercial.
-- **Taxi App / TaxiAmb**: sistema para operacion relacionada con transporte/taxis.
+- **Taxi App / Taxiamb.cl**: sistema para operacion relacionada con transporte/taxis.
 - **Ventas Manager**: plataforma para gestion de ventas, clientes, seguimiento comercial y administracion.
 - **Servicio Tecnico Manager**: sistema para gestion de servicios tecnicos, ordenes, clientes, estados y control operativo.
 - **PowerBIReports**: reportes y tableros orientados a analitica de negocio.
 
 > Algunos de estos repos pueden estar privados o no disponibles publicamente. Los incluyo como proyectos profesionales desarrollados, no como repos publicos necesariamente.
 
-### NutriJUM / NutriPU
+### NutriJUM.com
 
 Plataforma full-stack para gestion nutricional con dashboard web, backend API y app movil para pacientes.
 
